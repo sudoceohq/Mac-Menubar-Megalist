@@ -2222,6 +2222,7 @@ If you find that an app is missing, that any of the links are broken, or that th
 
 | Name | Description | Creator | Notes |
 | --- | --- | --- | --- |
+| [Kleam](https://github.com/sudoceohq/kleam) | Menubar app that plays synthesized mechanical keyboard and mouse sounds as you type | [Egor Markowskij](https://github.com/sudoceohq) | Free, open source (Apache 2.0) |
 | [QuickSound](https://github.com/tdimeco/QuickSound) | Description needed | Author info needed | Pricing info needed |
 
 ### Stocks
